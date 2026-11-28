@@ -14,7 +14,7 @@
 
 커밋 110개, 가짜 Agent로 돌리는 백엔드·화면·실행 관리 테스트 258개를 만들었고, 실제 설치판으로 시연 시나리오를 돌려 찾은 문제를 팀과 함께 고쳤습니다.
 
-- **포트폴리오**: https://rlawlsy.github.io/2026-capstone-bosun-agent/
+- **포트폴리오**: https://rlawlsy.github.io/bosun-agent/
 - **코드(팀 저장소)**: https://github.com/bosun-agent/bosun-agent
 - **내 포크**: https://github.com/rlawlsy/bosun-agent
 
