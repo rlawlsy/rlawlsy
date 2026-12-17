@@ -20,4 +20,4 @@
 
 ### 기술
 
-TypeScript · React · Node.js (Hono) · SQLite · Docker · Python · Java · C/C++ · SQL
+TypeScript · React · Node.js (Hono) · SQLite · Docker
