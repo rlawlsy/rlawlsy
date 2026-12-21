@@ -18,6 +18,17 @@
 - **코드(팀 저장소)**: https://github.com/bosun-agent/bosun-agent
 - **내 포크**: https://github.com/rlawlsy/bosun-agent
 
+### 프로젝트: 온마크 (개인, 2026.12)
+
+학생회 행사 선착순 신청 서비스입니다. 3,000명이 1초 안에 눌러도 정원을 넘지 않게 만들고, AWS에 올려 오픈·장애·배포 시험을 돌리며 찾은 문제를 고쳤습니다. 인프라 수업 개인 과제로 처음 배포한 것을 이어서 발전시켰습니다.
+
+- Redis가 남은 자리를 먼저 거르고, 정원은 PostgreSQL의 SQL 한 문장과 제약 조건이 최종 판정
+- ECS Fargate · RDS Multi-AZ · ElastiCache를 Terraform으로 만들고, GitHub Actions(OIDC)로 시험한 이미지를 그대로 배포, 이상하면 자동 롤백
+- AWS 시험에서 3,000명 동시 신청에도 정원 초과 0건, 배포 중 실패 요청 0 / 23,013, DB 전환 때 신청 실패 구간 약 3분 → 17초
+
+- **포트폴리오**: https://rlawlsy.github.io/ONMARK/
+- **코드**: https://github.com/rlawlsy/ONMARK
+
 ### 기술
 
-TypeScript · React · Node.js (Hono) · SQLite · Docker
+TypeScript · React · Node.js (Hono) · SQLite · PostgreSQL · Redis · Docker · AWS · Terraform · GitHub Actions
